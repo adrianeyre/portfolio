@@ -4,8 +4,15 @@
 
 **The source for [adrianeyre.co.uk](https://adrianeyre.co.uk): a single-page React portfolio of projects, skills and experience.**
 
+[![CI](https://github.com/adrianeyre/portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adrianeyre/portfolio/actions/workflows/ci.yml?query=branch%3Amain)
+[![Coverage](https://codecov.io/gh/adrianeyre/portfolio/graph/badge.svg?branch=main)](https://codecov.io/gh/adrianeyre/portfolio)
 [![Release](https://github.com/adrianeyre/portfolio/actions/workflows/release.yml/badge.svg)](https://github.com/adrianeyre/portfolio/actions/workflows/release.yml)
-[![Version](https://img.shields.io/github/package-json/v/adrianeyre/portfolio)](CHANGELOG.md)
+[![Pages](https://github.com/adrianeyre/portfolio/actions/workflows/pages.yml/badge.svg)](https://github.com/adrianeyre/portfolio/actions/workflows/pages.yml)
+[![Latest release](https://img.shields.io/github/v/release/adrianeyre/portfolio?sort=semver)](https://github.com/adrianeyre/portfolio/releases/latest)
+[![Node](https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white)](package.json)
+[![npm](https://img.shields.io/badge/npm-lockfile-CB3837?logo=npm&logoColor=white)](package-lock.json)
+[![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white)](https://www.conventionalcommits.org)
+[![semantic-release](https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release)](https://github.com/semantic-release/semantic-release)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 React 19 · TypeScript · Vite · Vitest · Stageshow · GitHub Pages
@@ -54,6 +61,7 @@ The site will be at **http://localhost:5173**, and changes reload as you save.
 | `npm run build`      | Type-checks, then builds the production site to `dist/` |
 | `npm run preview`    | Serves the production build locally                   |
 | `npm test`           | Runs the test suite once with Vitest                  |
+| `npm test -- --coverage` | Runs the tests and writes a coverage report to `coverage/` |
 | `npm run test:watch` | Runs the tests in watch mode                          |
 | `npm run typecheck`  | Type-checks the code without emitting files           |
 | `npm run screenshots` | Retakes the README screenshots from a running dev server |
@@ -95,12 +103,29 @@ All site content lives in **`src/data/*.json`**, so you can update most of it wi
 }
 ```
 
+A project can also list the status badges from its README under `badges`, each with a `label` (read out in place of the image), a shields.io `image` and a `link`. They show under the project's title, and each one only once shields.io reports it healthy, so a failing build or coverage that hasn't been uploaded yet never shows:
+
+```json
+"badges": [
+  {
+    "label": "CI status",
+    "image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/my-project/ci.yml?branch=main&label=CI",
+    "link": "https://github.com/adrianeyre/my-project/actions/workflows/ci.yml?query=branch%3Amain"
+  }
+]
+```
+
 ## Releases & deployment
 
-Releases and deployment are automated with [GitHub Actions](.github/workflows/release.yml):
+Checks, releases and deployment are automated with GitHub Actions, in three workflows that run one after another:
 
-- **Every pull request** to `main` is type-checked, tested and built.
-- **Every merge** to `main` runs [semantic-release](https://github.com/semantic-release/semantic-release). It uses the [Conventional Commit](https://www.conventionalcommits.org/) messages to bump the version and update the [CHANGELOG](CHANGELOG.md), then publishes the site to **GitHub Pages**.
+| Workflow | Runs | What it does |
+| --- | --- | --- |
+| [CI](.github/workflows/ci.yml) | Every pull request and every push to `main` | Typecheck, three test shards with coverage (sent to [Codecov](https://codecov.io/gh/adrianeyre/portfolio)) and the production build, all side by side; **CI passed** needs them all |
+| [Release](.github/workflows/release.yml) | When CI passes on `main` | [semantic-release](https://github.com/semantic-release/semantic-release) reads the [Conventional Commit](https://www.conventionalcommits.org/) messages to bump the version, update the [CHANGELOG](CHANGELOG.md) and tag a GitHub release |
+| [Pages](.github/workflows/pages.yml) | When Release finishes | Builds the released commit, so the footer shows the new version, and publishes it to **GitHub Pages** |
+
+A merge to `main` is live in about three minutes. Coverage uploads need a `CODECOV_TOKEN` repository secret; without one the upload is skipped and CI still passes.
 
 Write commit messages as `feat: …`, `fix: …`, `docs: …` and so on, so that each release gets the right version bump.
 

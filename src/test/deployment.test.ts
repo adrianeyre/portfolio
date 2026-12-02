@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import cname from '../../public/CNAME?raw';
+import pagesWorkflow from '../../.github/workflows/pages.yml?raw';
 import releaseWorkflow from '../../.github/workflows/release.yml?raw';
 import viteConfigSource from '../../vite.config.mts?raw';
 import { assetUrl } from '../utils/assetUrl';
@@ -36,10 +37,19 @@ describe('deployment', () => {
     expect(viteConfigSource).toMatch(/base:\s*'\/'/);
   });
 
-  it('does not let the workflow override the base', () => {
+  it('does not let the workflows override the base', () => {
     // The `/portfolio/` base used to be opt-in through this variable, which is
     // what shipped the broken build once the custom domain went live.
     expect(releaseWorkflow).not.toMatch(/GITHUB_PAGES/);
+    expect(pagesWorkflow).not.toMatch(/GITHUB_PAGES/);
+  });
+
+  it('publishes the released commit, not the one that started the run', () => {
+    // The footer shows package.json's version, which semantic-release bumps
+    // in a commit of its own: building any earlier commit labels the site
+    // with the previous release's number.
+    expect(pagesWorkflow).toMatch(/workflows: \[Release\]/);
+    expect(pagesWorkflow).toMatch(/ref: main/);
   });
 
   it('keeps the custom domain in the published output', () => {

@@ -1,0 +1,91 @@
+# Builds the site and publishes it to GitHub Pages, once a release has run.
+#
+# The site is built here, after the release, rather than in CI. The footer
+# shows the running version, and semantic-release writes that version into
+# package.json in release.yml — so anything that builds earlier, or from the
+# commit that started the run, publishes a site labelled with the *previous*
+# release's number. A release run that found nothing to release still
+# publishes, so a `docs:` or `fix(ci):` change reaches the site too.
+name: Pages
+
+on:
+  workflow_run:
+    workflows: [Release]
+    types: [completed]
+  workflow_dispatch:
+
+# Read-only for every job; only `deploy` is given the Pages scopes, so the
+# build never holds a token that can publish the site.
+permissions:
+  contents: read
+
+# One deployment at a time; a newer run waits rather than cancelling one that
+# is publishing, which would leave the site serving a mix of two builds.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build the site
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      # Configure Pages reads the site's settings; it writes nothing.
+      pages: read
+    steps:
+      - name: Check out the released commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # `main`, not the commit that started CI: the version bump
+          # semantic-release just pushed is one commit further on, and that
+          # bump is the whole reason this waits for the release.
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Report the version being published
+        run: echo "Publishing version $(node -p "require('./package.json').version")"
+
+      # Pages serves this site from the custom domain in `public/CNAME`
+      # (adrianeyre.co.uk), so the build needs no path prefix — see
+      # vite.config.mts. Vite copies `public/` verbatim into `dist`, which is
+      # what keeps the CNAME in the artifact this job uploads.
+      - name: Build
+        run: npm run build
+
+      - name: Configure Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write # publish the artifact
+      id-token: write # the deployment's provenance token
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
