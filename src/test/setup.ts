@@ -1,5 +1,5 @@
 import '@testing-library/jest-dom/vitest';
-import { afterEach, vi } from 'vitest';
+import { afterEach, beforeEach, vi } from 'vitest';
 import { cleanup } from '@testing-library/react';
 
 // jsdom does not implement IntersectionObserver, which Framer Motion's
@@ -47,6 +47,13 @@ if (!('ResizeObserver' in globalThis)) {
   }
   vi.stubGlobal('ResizeObserver', MockResizeObserver);
 }
+
+// Keep the tests off the network: the project cards ask shields.io how each
+// README badge reads, and a test run should neither wait on nor depend on it.
+// A test that cares answers the request itself with its own spy.
+beforeEach(() => {
+  vi.spyOn(globalThis, 'fetch').mockRejectedValue(new Error('No network in tests'));
+});
 
 // Unmount React trees and reset jsdom between tests.
 afterEach(() => {

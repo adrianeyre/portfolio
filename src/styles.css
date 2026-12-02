@@ -968,6 +968,35 @@ ol {
   line-height: 1.5;
 }
 
+.badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: -2px;
+  list-style: none;
+}
+
+.badge-list:empty {
+  display: none;
+}
+
+.badge-list a {
+  display: block;
+  border-radius: 3px;
+  line-height: 0;
+  transition: opacity 0.15s ease;
+}
+
+.badge-list a:hover {
+  opacity: 0.85;
+}
+
+.badge-list img {
+  display: block;
+  width: auto;
+  height: 20px;
+}
+
 .project-actions {
   display: flex;
   flex-wrap: wrap;
