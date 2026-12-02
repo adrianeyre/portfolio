@@ -354,6 +354,53 @@
 				"label": "CSS"
 			}
 		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/multi-game-interpreter/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/multi-game-interpreter/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/multi-game-interpreter/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/multi-game-interpreter"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/multi-game-interpreter/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/multi-game-interpreter/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/deployments/adrianeyre/multi-game-interpreter/github-pages?label=pages&logo=github",
+				"link": "https://github.com/adrianeyre/multi-game-interpreter/deployments/github-pages"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/multi-game-interpreter?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/multi-game-interpreter/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/multi-game-interpreter/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/multi-game-interpreter/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
 		"links": [
 			{
 				"text": "Repo",
@@ -410,6 +457,58 @@
 			},
 			{
 				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/soundcheck/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/soundcheck/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/soundcheck/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/soundcheck"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/soundcheck/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/soundcheck/actions/workflows/release.yml"
+			},
+			{
+				"label": "Installers workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/soundcheck/installers.yml?branch=main&label=installers",
+				"link": "https://github.com/adrianeyre/soundcheck/actions/workflows/installers.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/deployments/adrianeyre/soundcheck/github-pages?label=pages&logo=github",
+				"link": "https://adrianeyre.github.io/soundcheck/"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/soundcheck?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/soundcheck/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/soundcheck/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/soundcheck/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
 			}
 		],
 		"links": [
@@ -474,6 +573,53 @@
 			},
 			{
 				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/lookout/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/lookout/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/lookout/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/lookout"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/lookout/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/lookout/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/lookout/pages.yml?label=pages",
+				"link": "https://github.com/adrianeyre/lookout/actions/workflows/pages.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/lookout?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/lookout/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/lookout/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/lookout/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
 			}
 		],
 		"links": [
@@ -598,6 +744,63 @@
 				"label": "CSS"
 			}
 		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/agent-usage-widget/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/agent-usage-widget/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/agent-usage-widget/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/agent-usage-widget"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/agent-usage-widget/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/agent-usage-widget/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/agent-usage-widget/pages.yml?label=pages",
+				"link": "https://github.com/adrianeyre/agent-usage-widget/actions/workflows/pages.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/agent-usage-widget?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/agent-usage-widget/releases/latest"
+			},
+			{
+				"label": "macOS 26 or later",
+				"image": "https://img.shields.io/badge/macOS-%3E%3D26-000000?logo=apple&logoColor=white",
+				"link": "https://github.com/adrianeyre/agent-usage-widget/blob/main/project.yml"
+			},
+			{
+				"label": "Swift 6.2",
+				"image": "https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white",
+				"link": "https://github.com/adrianeyre/agent-usage-widget/blob/main/AgentUsageCore/Package.swift"
+			},
+			{
+				"label": "Node.js 26.14 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26.14-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/agent-usage-widget/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12",
+				"image": "https://img.shields.io/badge/pnpm-12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/agent-usage-widget/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
 		"links": [
 			{
 				"text": "Repo",
@@ -677,6 +880,53 @@
 				"label": "CSS"
 			}
 		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/email-platform/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/email-platform/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/email-platform/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/email-platform"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/email-platform/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/email-platform/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/email-platform/pages.yml?label=pages",
+				"link": "https://github.com/adrianeyre/email-platform/actions/workflows/pages.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/email-platform?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/email-platform/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/email-platform/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/email-platform/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
 		"links": [
 			{
 				"text": "Repo",
@@ -738,6 +988,53 @@
 				"label": "CSS"
 			}
 		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/location-scout/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/location-scout/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/location-scout/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/location-scout"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/location-scout/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/location-scout/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/location-scout/pages.yml?label=pages",
+				"link": "https://github.com/adrianeyre/location-scout/actions/workflows/pages.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/location-scout?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/location-scout/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/location-scout/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/location-scout/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
 		"links": [
 			{
 				"text": "Repo",
@@ -788,6 +1085,58 @@
 			},
 			{
 				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/xray/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/xray/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/xray/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/xray"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/xray?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/xray/releases/latest"
+			},
+			{
+				"label": "Website status",
+				"image": "https://img.shields.io/website?url=https%3A%2F%2Fxray.adrianeyre.co.uk&label=site",
+				"link": "https://xray.adrianeyre.co.uk/"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/xray/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/xray/blob/main/package.json"
+			},
+			{
+				"label": ".NET SDK 8 or later",
+				"image": "https://img.shields.io/badge/.NET%20SDK-%3E%3D8-512BD4?logo=dotnet&logoColor=white",
+				"link": "https://github.com/adrianeyre/xray/blob/main/docs/processes/ci.md"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			},
+			{
+				"label": "MIT licence",
+				"image": "https://img.shields.io/badge/license-MIT-blue",
+				"link": "https://github.com/adrianeyre/xray/blob/main/LICENSE"
 			}
 		],
 		"links": [
@@ -857,6 +1206,53 @@
 				"label": "CSS"
 			}
 		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/media-centre/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/media-centre/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/media-centre/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/media-centre"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/media-centre/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/media-centre/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/media-centre/pages.yml?label=pages",
+				"link": "https://github.com/adrianeyre/media-centre/actions/workflows/pages.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/media-centre?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/media-centre/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/media-centre/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/media-centre/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-angular-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
 		"links": [
 			{
 				"text": "Repo",
@@ -889,6 +1285,43 @@
 			},
 			{
 				"label": "WCAG 2.2 AA"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/belvoircare/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/belvoircare/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/belvoircare/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/belvoircare"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/belvoircare/pages%2Fpages-build-deployment?branch=main&label=pages",
+				"link": "https://github.com/adrianeyre/belvoircare/actions/workflows/pages/pages-build-deployment"
+			},
+			{
+				"label": "Website status",
+				"image": "https://img.shields.io/website?url=https%3A%2F%2Fbelvoircare.com&label=belvoircare.com",
+				"link": "https://belvoircare.com"
+			},
+			{
+				"label": "WCAG 2.2 AA",
+				"image": "https://img.shields.io/badge/WCAG-2.2%20AA-005A9C",
+				"link": "https://github.com/adrianeyre/belvoircare#accessibility-notes-for-future-edits"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/belvoircare/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/belvoircare/blob/main/package.json"
 			}
 		],
 		"links": [
@@ -926,6 +1359,53 @@
 			},
 			{
 				"label": "WCAG 2.2 AA"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/ab-electrical/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/ab-electrical/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/ab-electrical/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/ab-electrical"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/ab-electrical/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/ab-electrical/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/ab-electrical/pages.yml?label=pages",
+				"link": "https://github.com/adrianeyre/ab-electrical/actions/workflows/pages.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/ab-electrical?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/ab-electrical/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/ab-electrical/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/ab-electrical/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
 			}
 		],
 		"links": [
@@ -972,6 +1452,58 @@
 			},
 			{
 				"label": "WCAG 2.2 AA"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/portfolio/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/portfolio/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/portfolio/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/portfolio"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/portfolio/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/portfolio/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/portfolio/pages.yml?label=pages",
+				"link": "https://github.com/adrianeyre/portfolio/actions/workflows/pages.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/portfolio?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/portfolio/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/portfolio/blob/main/package.json"
+			},
+			{
+				"label": "npm with a lockfile",
+				"image": "https://img.shields.io/badge/npm-lockfile-CB3837?logo=npm&logoColor=white",
+				"link": "https://github.com/adrianeyre/portfolio/blob/main/package-lock.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			},
+			{
+				"label": "MIT licence",
+				"image": "https://img.shields.io/badge/license-MIT-blue",
+				"link": "https://github.com/adrianeyre/portfolio/blob/main/LICENSE"
 			}
 		],
 		"links": [
