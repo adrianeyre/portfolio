@@ -1,0 +1,134 @@
+# Typecheck, test and build, on every pull request and every push to main.
+#
+# Every check is its own job, and the tests are split into shards (Vitest's
+# `--shard`), so they all run side by side and the run takes about as long as
+# its slowest job rather than the sum of them all. A shard's number reaches
+# its command through the environment, never through `${{ … }}` in `run:`.
+# `CI passed` needs them all, so it is the one check to require.
+#
+# A push to main that passes here starts release.yml, which starts pages.yml:
+# CI → Release → Pages, each in a workflow of its own so each has a badge.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A pull request's run is only a check, so a newer push cancels it. Runs on
+# main are left to finish: each one is what decides whether its commit ships.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  typecheck:
+    name: Typecheck
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+  # Vitest, a shard of the test files each, with coverage. Each shard sends
+  # its coverage to Codecov, which merges them; the upload needs the
+  # CODECOV_TOKEN secret, and a failed upload never fails the run.
+  test:
+    name: Test (${{ matrix.shard }}/3)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Test
+        run: npm test -- --coverage --shard="$SHARD/3"
+        env:
+          SHARD: ${{ matrix.shard }}
+
+      - name: Upload coverage
+        if: ${{ !cancelled() }}
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          files: coverage/lcov.info
+          disable_search: true
+          flags: unit
+          name: test-${{ matrix.shard }}
+          fail_ci_if_error: false
+
+  # The production bundle, built as Pages will build it, so a change that
+  # typechecks and tests but fails to bundle never reaches main.
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+  # One check for the whole run, to require in a ruleset: it fails when any
+  # job above failed or was cancelled. It runs no code of its own.
+  ci-passed:
+    name: CI passed
+    if: ${{ always() }}
+    needs: [typecheck, test, build]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check every job passed
+        run: |
+          if [ "$RESULT" != "success" ]; then
+            echo "A job did not pass: $NEEDS"
+            exit 1
+          fi
+        env:
+          RESULT: ${{ contains(needs.*.result, 'failure') && 'failure' || contains(needs.*.result, 'cancelled') && 'cancelled' || 'success' }}
+          NEEDS: ${{ toJSON(needs) }}

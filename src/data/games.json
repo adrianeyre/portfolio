@@ -1,5 +1,110 @@
 [
 	{
+		"title": "City Builder",
+		"body": "An isometric city-building game for the browser, where the player designates the land and the city decides what gets built. Zone Residential, Commercial and Industrial land, lay roads, railways and motorways, and keep everyone powered, watered, safe and happy across 14 power plants, 29 services, 27 leisure venues and 57 parks and landmarks, with a Budget, Heatmaps, Advisors, Seasons and Disasters to manage. Then drop the Explorer pin to walk the streets in 3D, drive any car, bus or fire engine, take a train along your railway, or fly a plane or helicopter over the rooftops. A deterministic simulation runs in a Web Worker under a PixiJS map and a Svelte interface, with Three.js for Explore and over 400 original 3D models made in Blender. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/city-builder.png",
+			"link": "https://github.com/adrianeyre/city-builder"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "PixiJS"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "Svelte"
+			},
+			{
+				"label": "WebGL"
+			},
+			{
+				"label": "Web Workers"
+			},
+			{
+				"label": "Vite"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "Blender"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/city-builder/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/city-builder/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/city-builder/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/city-builder"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/city-builder/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/city-builder/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/city-builder/pages.yml?label=pages",
+				"link": "https://github.com/adrianeyre/city-builder/actions/workflows/pages.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/city-builder?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/city-builder/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/city-builder/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/city-builder/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/city-builder"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faGamepad",
+				"link": "https://city-builder.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
 		"title": "Hexathlon",
 		"body": "An arcade-style athletics game for the browser. Mash two keys in turn to build speed, then time your jumps and throws across six Events — 100m Dash, Long Jump, Javelin Throw, 110m Hurdles, Hammer Throw and High Jump — and reach the Standard in each to start a tougher Cycle. Arcade Sessions with Points and a High Score table, two players on one keyboard, Practice and Attract Mode, with keyboard, touch and gamepad controls that can all be remapped. Written in TypeScript and drawn on a Canvas, built into one minified script with no back end, and installable to play offline. Every sprite and sound is original work.",
 		"image": {
