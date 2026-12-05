@@ -415,6 +415,139 @@
 		]
 	},
 	{
+		"title": "Learn",
+		"body": "A free, fun, interactive training site with 50 Courses and over 400 bite-size Lessons across Technology — Docker, Kubernetes, Git, Kafka, SQL, Terraform and more — Development Fundamentals and Leadership & Management. Each Lesson teaches one idea at a time, with guided Terminal Labs where you type real commands and see what the real tool prints, short 3D clips of how things fit together, hands-on Challenges and randomised Quizzes that explain every answer. Cheatsheets come as web pages and printable PDFs, Read Aloud uses neural voices, and it is WCAG 2.2 AA throughout in light and dark themes. No accounts, no cookies and no tracking: your progress stays in your browser. Built with Astro, React and React Three Fiber. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/learn.png",
+			"link": "https://github.com/adrianeyre/learn"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "Astro"
+			},
+			{
+				"label": "React"
+			},
+			{
+				"label": "React Three Fiber"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "MDX"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "WCAG 2.2 AA"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/learn/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/learn/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/learn/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/learn"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/learn/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/learn/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/learn/deploy.yml?branch=main&label=pages",
+				"link": "https://github.com/adrianeyre/learn/actions/workflows/deploy.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/learn?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/learn/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/learn/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/learn/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			},
+			{
+				"label": "WCAG 2.2 AA",
+				"image": "https://img.shields.io/badge/WCAG_2.2-AA-1e7a3c",
+				"link": "https://github.com/adrianeyre/learn/blob/main/docs/architectural-decision-record/0012-wcag-2-2-aa-is-release-blocking.md"
+			},
+			{
+				"label": "TypeScript 7",
+				"image": "https://img.shields.io/badge/TypeScript-7-3178c6?logo=typescript&logoColor=white",
+				"link": "https://github.com/adrianeyre/learn/blob/main/tsconfig.json"
+			},
+			{
+				"label": "Astro 7",
+				"image": "https://img.shields.io/badge/Astro-7-bc52ee?logo=astro&logoColor=white",
+				"link": "https://astro.build"
+			},
+			{
+				"label": "MIT code licence",
+				"image": "https://img.shields.io/badge/code_licence-MIT-blue",
+				"link": "https://github.com/adrianeyre/learn/blob/main/LICENSE"
+			},
+			{
+				"label": "Content licence CC BY-NC-SA 4.0",
+				"image": "https://img.shields.io/badge/content_licence-CC_BY--NC--SA_4.0-lightgrey",
+				"link": "https://github.com/adrianeyre/learn/blob/main/LICENSE-CONTENT.md"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/learn"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faGraduationCap",
+				"link": "https://learn.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
 		"title": "Soundcheck",
 		"body": "A music creation app — a DAW — whose Assistant, an LLM co-producer, can both edit and listen to your song. The Audio Engine is written in Rust and the UI in React: the desktop app runs the engine natively on the audio device through Tauri, and the lighter Browser Version runs the same engine as WebAssembly in an AudioWorklet, with nothing to install. Tracks, a Timeline, a Step Sequencer, Instruments, recording, a Mixer and WAV or MP3 export, with every edit undoable. Built to WCAG 2.2 AA across its dark and light themes and six colour palettes. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
 		"image": {
