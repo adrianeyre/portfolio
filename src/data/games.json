@@ -201,6 +201,126 @@
 		]
 	},
 	{
+		"title": "Spot the Difference",
+		"body": "A free browser game: compare two near-identical pictures and find every difference, across 200 procedurally generated Levels from Easy to Extremely Hard. Park, city, beach, farm and underwater scenes are drawn in code, rising from calm close-ups for children to dense, realistic crowds where only the slightest thing differs. Choose your next Level from a 3D journey map with a named landmark at every stop, play as a hero you design with a companion pet, and earn bronze to platinum Badges. Scoring rewards care, with points for each find, a penalty for each miss, a time bonus and one to three stars, plus ten Hints for the whole game. Built to WCAG 2.2 AA with keyboard, mouse and touch play. No account, no adverts and no back end: your progress stays in your browser. Built with React, React Three Fiber and Vite. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/spot-the-difference.png",
+			"link": "https://github.com/adrianeyre/spot-the-difference"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "React"
+			},
+			{
+				"label": "React Three Fiber"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "Vite"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "WCAG 2.2 AA"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/spot-the-difference/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/spot-the-difference/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Code coverage",
+				"image": "https://img.shields.io/codecov/c/github/adrianeyre/spot-the-difference/main?label=coverage",
+				"link": "https://codecov.io/gh/adrianeyre/spot-the-difference"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/spot-the-difference/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/spot-the-difference/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/spot-the-difference/deploy.yml?branch=main&label=pages",
+				"link": "https://github.com/adrianeyre/spot-the-difference/actions/workflows/deploy.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/spot-the-difference?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/spot-the-difference/releases/latest"
+			},
+			{
+				"label": "Play online",
+				"image": "https://img.shields.io/badge/play-online-1f5c4a",
+				"link": "https://adrianeyre.github.io/spot-the-difference/"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/spot-the-difference/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/spot-the-difference/blob/main/package.json"
+			},
+			{
+				"label": "TypeScript 7",
+				"image": "https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white",
+				"link": "https://github.com/adrianeyre/spot-the-difference/blob/main/docs/guide/development.md#typescript-versions"
+			},
+			{
+				"label": "WCAG 2.2 AA",
+				"image": "https://img.shields.io/badge/WCAG-2.2%20AA-1f5c4a",
+				"link": "https://github.com/adrianeyre/spot-the-difference/blob/main/docs/accessibility-audit-v1.md"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/spot-the-difference"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faGamepad",
+				"link": "https://adrianeyre.github.io/spot-the-difference/"
+			}
+		]
+	},
+	{
 		"title": "Pacman",
 		"body": "A desktop remake of the arcade original, written in C# as a Windows application and unit tested throughout with NUnit. The ghosts hunt the player around the maze as they do in the 1980 game.",
 		"image": {
