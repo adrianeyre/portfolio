@@ -362,14 +362,9 @@
 		],
 		"badges": [
 			{
-				"label": "Release and website workflow status",
+				"label": "Release workflow status",
 				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/review-loop/release.yml?branch=main&label=release",
 				"link": "https://github.com/adrianeyre/review-loop/actions/workflows/release.yml"
-			},
-			{
-				"label": "Website status",
-				"image": "https://img.shields.io/website?url=https%3A%2F%2Freview-loop.adrianeyre.co.uk%2F&label=website",
-				"link": "https://review-loop.adrianeyre.co.uk/"
 			},
 			{
 				"label": "Latest release",
@@ -377,13 +372,13 @@
 				"link": "https://github.com/adrianeyre/review-loop/releases/latest"
 			},
 			{
-				"label": "Node.js 26.15 or later",
-				"image": "https://img.shields.io/badge/node-%3E%3D26.15-339933?logo=node.js&logoColor=white",
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
 				"link": "https://github.com/adrianeyre/review-loop/blob/main/package.json"
 			},
 			{
-				"label": "pnpm 12.29 or later",
-				"image": "https://img.shields.io/badge/pnpm-%3E%3D12.29-F69220?logo=pnpm&logoColor=white",
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
 				"link": "https://github.com/adrianeyre/review-loop/blob/main/package.json"
 			},
 			{
@@ -467,7 +462,7 @@
 			{
 				"label": "End-to-end tests status",
 				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/sparkbench/e2e.yml?branch=main&label=e2e",
-				"link": "https://github.com/adrianeyre/sparkbench/actions/workflows/e2e.yml"
+				"link": "https://github.com/adrianeyre/sparkbench/actions/workflows/e2e.yml?query=branch%3Amain"
 			},
 			{
 				"label": "Release workflow status",
@@ -475,9 +470,9 @@
 				"link": "https://github.com/adrianeyre/sparkbench/actions/workflows/release.yml"
 			},
 			{
-				"label": "Website status",
-				"image": "https://img.shields.io/website?url=https%3A%2F%2Fsparkbench.adrianeyre.co.uk%2F&label=website",
-				"link": "https://sparkbench.adrianeyre.co.uk/"
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/sparkbench/deploy.yml?branch=main&label=pages",
+				"link": "https://github.com/adrianeyre/sparkbench/actions/workflows/deploy.yml"
 			},
 			{
 				"label": "Latest release",
@@ -485,18 +480,13 @@
 				"link": "https://github.com/adrianeyre/sparkbench/releases/latest"
 			},
 			{
-				"label": "MIT licence",
-				"image": "https://img.shields.io/github/license/adrianeyre/sparkbench",
-				"link": "https://github.com/adrianeyre/sparkbench/blob/main/LICENSE"
+				"label": "Node.js 26.14.0",
+				"image": "https://img.shields.io/badge/node-26.14.0-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/sparkbench/blob/main/package.json"
 			},
 			{
-				"label": "Node.js 26.14",
-				"image": "https://img.shields.io/badge/node-26.14-339933?logo=node.js&logoColor=white",
-				"link": "https://github.com/adrianeyre/sparkbench/blob/main/.nvmrc"
-			},
-			{
-				"label": "pnpm 12",
-				"image": "https://img.shields.io/badge/pnpm-12-F69220?logo=pnpm&logoColor=white",
+				"label": "pnpm 12.26.0",
+				"image": "https://img.shields.io/badge/pnpm-12.26.0-F69220?logo=pnpm&logoColor=white",
 				"link": "https://github.com/adrianeyre/sparkbench/blob/main/package.json"
 			},
 			{
