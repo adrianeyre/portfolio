@@ -322,6 +322,198 @@
 		]
 	},
 	{
+		"title": "Review Loop",
+		"body": "A Claude Code skill that runs an AI review loop on GitHub Pull Requests: one PR, every open PR in a repo, or every open PR across an org. An AI Reviewer checks each PR for correctness, security and vulnerabilities, breakage, tests and the repo’s own standards; while it requests changes, an AI Coder fixes what is right, replies to every finding and pushes, and the Reviewer reviews again, until it approves or a round limit hands the PR to a human. ChatGPT reviews and Claude codes by default, and either role can be any AI provider AI Office serves. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/review-loop.png",
+			"link": "https://github.com/adrianeyre/review-loop"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "Python"
+			},
+			{
+				"label": "React"
+			},
+			{
+				"label": "Claude Code"
+			},
+			{
+				"label": "GitHub"
+			},
+			{
+				"label": "AI Agents"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/review-loop/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/review-loop/actions/workflows/release.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/review-loop?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/review-loop/releases/latest"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/review-loop/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/review-loop/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/review-loop"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faCodePullRequest",
+				"link": "https://review-loop.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
+		"title": "Sparkbench",
+		"body": "A free 3D electronics simulator in the browser: place Components on a breadboard, wire them up, press Run and watch the Circuit behave. Guided Missions build circuits step by step, Lessons pair short topics with a live Circuit and live maths, Quizzes cover colour bands, finding the part, spotting the fault and predicting the result, and a Library holds a datasheet for every one of its 354 Components. It works on phones and tablets and offline, in six themes and 14 languages. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/sparkbench.png",
+			"link": "https://github.com/adrianeyre/sparkbench"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "Svelte"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "Rapier"
+			},
+			{
+				"label": "CodeMirror"
+			},
+			{
+				"label": "PWA"
+			},
+			{
+				"label": "Vite"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/sparkbench/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/sparkbench/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "End-to-end tests status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/sparkbench/e2e.yml?branch=main&label=e2e",
+				"link": "https://github.com/adrianeyre/sparkbench/actions/workflows/e2e.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/sparkbench/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/sparkbench/actions/workflows/release.yml"
+			},
+			{
+				"label": "Pages deployment status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/sparkbench/deploy.yml?branch=main&label=pages",
+				"link": "https://github.com/adrianeyre/sparkbench/actions/workflows/deploy.yml"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/sparkbench?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/sparkbench/releases/latest"
+			},
+			{
+				"label": "Node.js 26.14.0",
+				"image": "https://img.shields.io/badge/node-26.14.0-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/sparkbench/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12.26.0",
+				"image": "https://img.shields.io/badge/pnpm-12.26.0-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/sparkbench/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/sparkbench"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faMicrochip",
+				"link": "https://sparkbench.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
 		"title": "Multi Game Interpreter",
 		"body": "A browser based interpreter for eight classic adventure game engine families — LucasArts SCUMM, Sierra AGI and SCI, Adventure Soft AGOS, and Revolution’s Sky, Lure and both Broken Swords. Written from scratch in TypeScript against the original file formats, it runs the games’ own bytecode on a canvas with no plugins, no WebAssembly and no server. It ships with no game data: you point it at files from a copy you own, and nothing leaves your machine. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
 		"image": {
