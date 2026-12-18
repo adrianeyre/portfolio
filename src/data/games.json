@@ -321,6 +321,100 @@
 		]
 	},
 	{
+		"title": "Dinoverse",
+		"body": "A kid-friendly website for exploring more than a hundred prehistoric Creatures, from the Triassic to the end of the Cretaceous, in realistic 3D and augmented reality. Spin each Creature round, switch between its Life and Fossil views, tap Hotspots for facts and have everything read aloud. Stand it next to a child or a bus, line several up side by side, or place one life-size in your room with AR. Browse with search and filters, explore the world map and the Timeline, take quizzes, play eight games such as Fossil Dig, Memory Match and Dino Top Trumps, design a dinosaur, erupt a volcano in Volcano Maker, and collect Stickers, Badges and your own Dino Park. Easy and Expert Levels, high contrast, less movement, dyslexia-friendly letters and keyboard and screen reader support. No backend, no accounts, no ads and no tracking. Built with React, React Three Fiber, model-viewer and Vite. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/dinoverse.png",
+			"link": "https://github.com/adrianeyre/dinoverse"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "React"
+			},
+			{
+				"label": "React Three Fiber"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "model-viewer"
+			},
+			{
+				"label": "AR"
+			},
+			{
+				"label": "Zustand"
+			},
+			{
+				"label": "Vite"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "WCAG 2.2 AA"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI and deploy status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/dinoverse/ci-deploy.yml?branch=main&label=CI%20and%20deploy",
+				"link": "https://github.com/adrianeyre/dinoverse/actions/workflows/ci-deploy.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Play online",
+				"image": "https://img.shields.io/badge/play-online-1f5c4a",
+				"link": "https://dinoverse.adrianeyre.co.uk"
+			},
+			{
+				"label": "Node.js 22 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/dinoverse/blob/main/package.json"
+			},
+			{
+				"label": "TypeScript 6",
+				"image": "https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white",
+				"link": "https://github.com/adrianeyre/dinoverse/blob/main/package.json"
+			},
+			{
+				"label": "WCAG 2.2 AA",
+				"image": "https://img.shields.io/badge/WCAG-2.2%20AA-1f5c4a",
+				"link": "https://github.com/adrianeyre/dinoverse/blob/main/docs/accessibility.md"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/dinoverse"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faGamepad",
+				"link": "https://dinoverse.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
 		"title": "Pacman",
 		"body": "A desktop remake of the arcade original, written in C# as a Windows application and unit tested throughout with NUnit. The ghosts hunt the player around the maze as they do in the 1980 game.",
 		"image": {
