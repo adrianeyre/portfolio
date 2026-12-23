@@ -201,6 +201,118 @@
 		]
 	},
 	{
+		"title": "DJ Experience",
+		"body": "A first-person 3D DJ game for the browser: mix your own music on realistic gear in front of a crowd that reacts to how well you play. Beat match, EQ, filter, loop, scratch and cue in your headphones on CDJ-style Decks, turntables, Mixers and a Sampler, using your own audio files, which never leave your browser, or the twelve Tracks that come with the game. A clean mix lifts the Crowd Energy, a Trainwreck gets you booed, and the lights follow the beat. Build a career across 21 Venues, from a house party to a festival main stage, earning XP, Reputation and 17 Achievements, or take on the Daily Challenge, Free Play and a step-by-step Tutorial. Play with a mouse, the keyboard, a MIDI controller, touch on a tablet or a VR headset (preview), then record your Set, save highlight clips and take pictures in Photo Mode. Contains flashing lights, with a reduced-flash mode that is on by default. Built with React, React Three Fiber and the Web Audio API, with no account, no server and nothing to install. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/dj-experience.png",
+			"link": "https://github.com/adrianeyre/dj-experience"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "React"
+			},
+			{
+				"label": "React Three Fiber"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "Web Audio API"
+			},
+			{
+				"label": "AudioWorklet"
+			},
+			{
+				"label": "Web MIDI"
+			},
+			{
+				"label": "WebXR"
+			},
+			{
+				"label": "Vite"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "WCAG 2.2 AA"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/dj-experience/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/dj-experience/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/dj-experience?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/dj-experience/releases/latest"
+			},
+			{
+				"label": "Play online",
+				"image": "https://img.shields.io/badge/play-online-1f5c4a",
+				"link": "https://dj-experience.adrianeyre.co.uk"
+			},
+			{
+				"label": "Node.js 26.15.1 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26.15.1-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/dj-experience/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12.30",
+				"image": "https://img.shields.io/badge/pnpm-12.30-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/dj-experience/blob/main/package.json"
+			},
+			{
+				"label": "TypeScript 7",
+				"image": "https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white",
+				"link": "https://github.com/adrianeyre/dj-experience/blob/main/package.json"
+			},
+			{
+				"label": "WCAG 2.2 AA",
+				"image": "https://img.shields.io/badge/WCAG-2.2%20AA-1f5c4a",
+				"link": "https://github.com/adrianeyre/dj-experience/blob/main/apps/web/src/site/documents/accessibility.md"
+			},
+			{
+				"label": "MIT licence",
+				"image": "https://img.shields.io/badge/licence-MIT-1f5c4a",
+				"link": "https://github.com/adrianeyre/dj-experience/blob/main/LICENSE"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/dj-experience"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faGamepad",
+				"link": "https://dj-experience.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
 		"title": "Spot the Difference",
 		"body": "A free browser game: compare two near-identical pictures and find every difference, across 200 procedurally generated Levels from Easy to Extremely Hard. Park, city, beach, farm and underwater scenes are drawn in code, rising from calm close-ups for children to dense, realistic crowds where only the slightest thing differs. Choose your next Level from a 3D journey map with a named landmark at every stop, play as a hero you design with a companion pet, and earn bronze to platinum Badges. Scoring rewards care, with points for each find, a penalty for each miss, a time bonus and one to three stars, plus ten Hints for the whole game. Built to WCAG 2.2 AA with keyboard, mouse and touch play. No account, no adverts and no back end: your progress stays in your browser. Built with React, React Three Fiber and Vite. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
 		"image": {
