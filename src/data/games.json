@@ -263,11 +263,6 @@
 				"link": "https://github.com/adrianeyre/noshwick/actions/workflows/ci.yml?query=branch%3Amain"
 			},
 			{
-				"label": "Latest release",
-				"image": "https://img.shields.io/github/v/release/adrianeyre/noshwick?sort=semver&label=version",
-				"link": "https://github.com/adrianeyre/noshwick/releases/latest"
-			},
-			{
 				"label": "Play online",
 				"image": "https://img.shields.io/badge/play-online-1f5c4a",
 				"link": "https://noshwick.adrianeyre.co.uk"
