@@ -167,19 +167,29 @@
 				"link": "https://github.com/adrianeyre/twistopia/releases/latest"
 			},
 			{
-				"label": "Play online",
-				"image": "https://img.shields.io/badge/play-online-1f5c4a",
-				"link": "https://twistopia.adrianeyre.co.uk"
-			},
-			{
 				"label": "Node.js 26.15.1 or later",
 				"image": "https://img.shields.io/badge/node-%3E%3D26.15.1-339933?logo=node.js&logoColor=white",
 				"link": "https://github.com/adrianeyre/twistopia/blob/main/package.json"
 			},
 			{
-				"label": "pnpm 12.31",
-				"image": "https://img.shields.io/badge/pnpm-12.31-F69220?logo=pnpm&logoColor=white",
+				"label": "pnpm 12",
+				"image": "https://img.shields.io/badge/pnpm-12-F69220?logo=pnpm&logoColor=white",
 				"link": "https://github.com/adrianeyre/twistopia/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			},
+			{
+				"label": "Play online",
+				"image": "https://img.shields.io/badge/play-online-1f5c4a",
+				"link": "https://twistopia.adrianeyre.co.uk"
 			},
 			{
 				"label": "TypeScript 7",
@@ -263,9 +273,14 @@
 				"link": "https://github.com/adrianeyre/noshwick/actions/workflows/ci.yml?query=branch%3Amain"
 			},
 			{
-				"label": "Play online",
-				"image": "https://img.shields.io/badge/play-online-1f5c4a",
+				"label": "Website status",
+				"image": "https://img.shields.io/website?url=https%3A%2F%2Fnoshwick.adrianeyre.co.uk&label=website&up_message=live&down_message=down",
 				"link": "https://noshwick.adrianeyre.co.uk"
+			},
+			{
+				"label": "Version",
+				"image": "https://img.shields.io/github/package-json/v/adrianeyre/noshwick?filename=apps%2Fweb%2Fpackage.json&label=version",
+				"link": "https://github.com/adrianeyre/noshwick/blob/main/CHANGELOG.md"
 			},
 			{
 				"label": "Node.js 26.15.1 or later",
@@ -273,9 +288,24 @@
 				"link": "https://github.com/adrianeyre/noshwick/blob/main/package.json"
 			},
 			{
-				"label": "pnpm 12.31",
-				"image": "https://img.shields.io/badge/pnpm-12.31-F69220?logo=pnpm&logoColor=white",
+				"label": "pnpm 12.31 or later",
+				"image": "https://img.shields.io/badge/pnpm-%3E%3D12.31-F69220?logo=pnpm&logoColor=white",
 				"link": "https://github.com/adrianeyre/noshwick/blob/main/package.json"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			},
+			{
+				"label": "Play online",
+				"image": "https://img.shields.io/badge/play-online-1f5c4a",
+				"link": "https://noshwick.adrianeyre.co.uk"
 			},
 			{
 				"label": "TypeScript 7",
