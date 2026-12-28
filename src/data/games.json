@@ -105,6 +105,208 @@
 		]
 	},
 	{
+		"title": "Twistopia",
+		"body": "A free 3D theme park game for the browser: design a park from above, then walk around it and ride what you built. Choose from 200 Rides, 50 of them roller coasters, and ride every one yourself, or design your own Coasters in a track editor that rates them from a test run. Add 20 Stalls, 16 Facilities and eleven themed zones, from pirate to neon city, shape the land with hills, lakes, bridges and underpasses, and hire mechanics, cleaners and entertainers to keep the park running through weather, night, Halloween and Christmas. Unlock more through research in Career, beat the clock in five Challenge scenarios, or build freely in Sandbox. Play on a computer, phone or tablet, with menus built to WCAG 2.2 AA. No account, adverts, cookies or tracking: your parks stay in your browser. Built with React, React Three Fiber and Vite. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/twistopia.png",
+			"link": "https://github.com/adrianeyre/twistopia"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "React"
+			},
+			{
+				"label": "React Three Fiber"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "Zustand"
+			},
+			{
+				"label": "Zod"
+			},
+			{
+				"label": "Vite"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "WCAG 2.2 AA"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/twistopia/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/twistopia/actions/workflows/release.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/twistopia?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/twistopia/releases/latest"
+			},
+			{
+				"label": "Play online",
+				"image": "https://img.shields.io/badge/play-online-1f5c4a",
+				"link": "https://twistopia.adrianeyre.co.uk"
+			},
+			{
+				"label": "Node.js 26.15.1 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26.15.1-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/twistopia/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12.31",
+				"image": "https://img.shields.io/badge/pnpm-12.31-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/twistopia/blob/main/package.json"
+			},
+			{
+				"label": "TypeScript 7",
+				"image": "https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white",
+				"link": "https://github.com/adrianeyre/twistopia/blob/main/package.json"
+			},
+			{
+				"label": "WCAG 2.2 AA",
+				"image": "https://img.shields.io/badge/WCAG-2.2%20AA-1f5c4a",
+				"link": "https://github.com/adrianeyre/twistopia/blob/main/docs/accessibility.md"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/twistopia"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faGamepad",
+				"link": "https://twistopia.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
+		"title": "Noshwick",
+		"body": "A free 3D browser game: steer a hungry hole and swallow everything. Start with litter bins and parcels, grow with every bite, and work up to taxis, barns and skyscrapers, swallowing the Targets before the time runs out. Play through eighteen toy-like Worlds, a Daily Challenge and an Endless mode, dress up an Avatar, spend the Coins you earn on Skins, Trails and Rim effects, and build Levels of your own in the Level maker. Play by dragging, tapping, keyboard or gamepad, with a Relaxed Mode that takes the timer away. Runs on phones and computers, installs to play offline, and has no adverts, accounts or trackers. Built with React, React Three Fiber, Rapier physics and Vite. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/noshwick.png",
+			"link": "https://github.com/adrianeyre/noshwick"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "React"
+			},
+			{
+				"label": "React Three Fiber"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "Rapier"
+			},
+			{
+				"label": "PWA"
+			},
+			{
+				"label": "Vite"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "WCAG 2.2 AA"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/noshwick/ci.yml?branch=main&label=CI",
+				"link": "https://github.com/adrianeyre/noshwick/actions/workflows/ci.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/noshwick?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/noshwick/releases/latest"
+			},
+			{
+				"label": "Play online",
+				"image": "https://img.shields.io/badge/play-online-1f5c4a",
+				"link": "https://noshwick.adrianeyre.co.uk"
+			},
+			{
+				"label": "Node.js 26.15.1 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26.15.1-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/noshwick/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12.31",
+				"image": "https://img.shields.io/badge/pnpm-12.31-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/noshwick/blob/main/package.json"
+			},
+			{
+				"label": "TypeScript 7",
+				"image": "https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white",
+				"link": "https://github.com/adrianeyre/noshwick/blob/main/package.json"
+			},
+			{
+				"label": "WCAG 2.2 AA",
+				"image": "https://img.shields.io/badge/WCAG-2.2%20AA-1f5c4a",
+				"link": "https://github.com/adrianeyre/noshwick/blob/main/docs/accessibility/README.md"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/noshwick"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faGamepad",
+				"link": "https://noshwick.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
 		"title": "Hexathlon",
 		"body": "An arcade-style athletics game for the browser. Mash two keys in turn to build speed, then time your jumps and throws across six Events — 100m Dash, Long Jump, Javelin Throw, 110m Hurdles, Hammer Throw and High Jump — and reach the Standard in each to start a tougher Cycle. Arcade Sessions with Points and a High Score table, two players on one keyboard, Practice and Attract Mode, with keyboard, touch and gamepad controls that can all be remapped. Written in TypeScript and drawn on a Canvas, built into one minified script with no back end, and installable to play offline. Every sprite and sound is original work.",
 		"image": {
