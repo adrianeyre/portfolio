@@ -2,11 +2,11 @@ import { fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import ProjectGallery, { badgeJsonUrl, type Project } from './ProjectGallery';
 import { ThemeProvider } from '../theme/ThemeProvider';
-import gamesData from '../data/games.json';
 import projectsData from '../data/projects.json';
 
 const project = (overrides: Partial<Project> = {}): Project => ({
   title: 'Example',
+  category: 'projects',
   body: 'An example project.',
   image: { filename: '/images/projects/portfolio.png' },
   tags: [{ label: 'TypeScript' }],
@@ -110,7 +110,6 @@ describe('ProjectGallery badges', () => {
  */
 describe.each([
   ['projects.json', projectsData as Project[]],
-  ['games.json', gamesData as Project[]],
 ])('%s badges', (_name, data) => {
   it.each(data.filter((entry) => entry.badges).map((entry) => [entry.title, entry.badges!] as const))(
     '%s has unique labels and shields.io images',

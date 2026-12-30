@@ -107,6 +107,12 @@
   --thumb-border: rgba(45, 212, 191, 0.3);
   /* The ground behind a Stageshow illustration (the kit's --ss-well). */
   --well: #151518;
+
+  /* One hue per project category, all at least 9:1 on --bg. */
+  --cat-projects: #5eead4;
+  --cat-utils: #93c5fd;
+  --cat-educational: #fcd34d;
+  --cat-games: #f0abfc;
 }
 
 :root[data-theme='light'] {
@@ -145,6 +151,12 @@
   --shadow-nav: 0 1px 0 rgba(24, 24, 27, 0.08);
   --thumb-border: rgba(15, 118, 110, 0.3);
   --well: #efeeec;
+
+  /* At least 5:1 on --bg and white. */
+  --cat-projects: #0f766e;
+  --cat-utils: #1d4ed8;
+  --cat-educational: #92400e;
+  --cat-games: #a21caf;
 }
 
 *,
@@ -417,7 +429,7 @@ ol {
 }
 
 /*
- * Ten links need about 1100px on one row beside the brand; any narrower and
+ * Nine links need about 1020px on one row beside the brand; any narrower and
  * they slide under it, so they move to their own row a little before that.
  */
 @media (max-width: 1120px) {
@@ -867,6 +879,151 @@ ol {
 
 /* ---- Projects ---- */
 
+/*
+ * Each category sets --category to its own hue. The hue marks the picker, the
+ * panel and the kicker, but the icon and name always say the same thing, so
+ * nothing depends on telling colours apart.
+ */
+[data-category='projects'] {
+  --category: var(--cat-projects);
+}
+
+[data-category='utils'] {
+  --category: var(--cat-utils);
+}
+
+[data-category='educational'] {
+  --category: var(--cat-educational);
+}
+
+[data-category='games'] {
+  --category: var(--cat-games);
+}
+
+.category-picker {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.category-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  height: 100%;
+  padding: 20px;
+  border: 1px solid color-mix(in srgb, var(--category) 30%, transparent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.category-tile:hover {
+  border-color: var(--category);
+}
+
+/* The open category: a full-strength ring and tint, and a filled icon. */
+.category-tile[aria-selected='true'] {
+  border-color: var(--category);
+  background: color-mix(in srgb, var(--category) 14%, var(--surface));
+  box-shadow: inset 0 0 0 1px var(--category);
+}
+
+.category-tile[aria-selected='true'] .category-icon {
+  background: var(--category);
+  color: var(--bg);
+}
+
+.category-tile:focus-visible {
+  outline: 2px solid var(--category);
+  outline-offset: 3px;
+}
+
+.category-icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--category) 16%, transparent);
+  color: var(--category);
+}
+
+.category-tile .category-icon {
+  margin-bottom: 10px;
+}
+
+.category-name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.category-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--category);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.category-group {
+  margin-top: 16px;
+  padding: clamp(12px, 2.5vw, 32px);
+  border: 1px solid color-mix(in srgb, var(--category) 40%, transparent);
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--category) 7%, var(--bg));
+  scroll-margin-top: 8px;
+}
+
+.category-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 8px 0 24px;
+}
+
+.category-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 14px;
+}
+
+.category-header h3 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.category-header p {
+  max-width: 62ch;
+  margin-top: 6px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1040px) {
+  .category-picker {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .category-picker {
+    gap: 10px;
+  }
+
+  .category-tile {
+    padding: 14px;
+  }
+}
+
 .project-card {
   display: flex;
   flex-direction: column;
@@ -915,17 +1072,17 @@ ol {
 }
 
 .project-kicker {
-  color: var(--accent-text);
+  color: var(--category, var(--accent-text));
   font-size: 0.85rem;
   font-weight: 600;
 }
 
-.project-body h3 {
+.project-body h4 {
   margin: 0;
   font-size: 1.3rem;
 }
 
-.project-card.featured h3 {
+.project-card.featured h4 {
   font-size: clamp(1.6rem, 3vw, 2.1rem);
 }
 

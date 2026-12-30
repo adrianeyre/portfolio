@@ -19,9 +19,11 @@ interface ProjectBadge {
   link: string;
 }
 
-/** One entry of `projects.json` or `games.json`; both share this shape. */
+/** One entry of `projects.json`. */
 export interface Project {
   title: string;
+  /** The `id` of the category in `projectCategories.ts` it is listed under. */
+  category: string;
   body: string;
   image: { filename: string };
   tags: { label: string }[];
@@ -29,8 +31,8 @@ export interface Project {
   links?: ProjectLink[];
 }
 
-/** How many grid cards show under the featured one before "Show all": three rows of three. */
-const INITIAL_GRID = 9;
+/** How many grid cards show under the featured one before "Show all": one row of three. */
+const INITIAL_GRID = 3;
 
 /** Colours shields.io gives a bad or missing reading: failing, unknown, not found, no status. */
 const UNHEALTHY_COLOURS = new Set(['red', 'critical', 'lightgrey', 'inactive', 'grey', 'gray']);
@@ -98,7 +100,7 @@ const ProjectCard = ({ project, kicker }: { project: Project; kicker?: string })
       </div>
       <div className="project-body">
         {featured && <span className="project-kicker">{kicker}</span>}
-        <h3>{project.title}</h3>
+        <h4>{project.title}</h4>
         {project.badges && project.badges.length > 0 && (
           <ul className="badge-list" aria-label={`${project.title} status`}>
             {project.badges.map((badge) => (
@@ -160,7 +162,9 @@ interface ProjectGalleryProps {
 const ProjectGallery = ({ projects, kicker, gridLabel, noun }: ProjectGalleryProps) => {
   const [showAll, setShowAll] = useState(false);
   const [featured, ...rest] = projects;
-  const visible = showAll ? rest : rest.slice(0, INITIAL_GRID);
+  // A button that reveals a single card is not worth pressing, so show that card.
+  const collapsible = rest.length > INITIAL_GRID + 1;
+  const visible = showAll || !collapsible ? rest : rest.slice(0, INITIAL_GRID);
 
   return (
     <>
@@ -176,7 +180,7 @@ const ProjectGallery = ({ projects, kicker, gridLabel, noun }: ProjectGalleryPro
           </li>
         ))}
       </ul>
-      {rest.length > INITIAL_GRID && (
+      {collapsible && (
         <div className="section-more">
           <button
             type="button"

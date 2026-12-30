@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import menuData from '../data/menu.json';
 import ThemeToggle from '../components/ThemeToggle';
 import { useScrollSpy } from '../hooks/useScrollSpy';
-import { scrollToSection } from '../utils/scrollToSection';
+import { scrollToSection, setAddress } from '../utils/scrollToSection';
 import { assetUrl } from '../utils/assetUrl';
 
 const sections = menuData.map((item) => ({ id: item.link, label: item.title }));
@@ -32,6 +32,7 @@ const NavBar = () => {
           href="#top"
           onClick={(event) => {
             event.preventDefault();
+            setAddress('');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
         >

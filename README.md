@@ -23,7 +23,7 @@ React 19 · TypeScript · Vite · Vitest · Stageshow · GitHub Pages
 
 ## Screenshots
 
-The design is built with the [Stageshow](https://github.com/benjitaylor/skills) skill: a quiet page with a single accent colour, and product illustrations made with its React kit rather than decorative cards.
+The design is built with the [Stageshow](https://github.com/benjitaylor/skills) skill: a quiet page with a single accent colour (plus one colour for each project category), and product illustrations made with its React kit rather than decorative cards.
 
 | Dark theme | Phone |
 | --- | --- |
@@ -31,7 +31,7 @@ The design is built with the [Stageshow](https://github.com/benjitaylor/skills) 
 
 | Skills | Projects |
 | --- | --- |
-| ![The Skills bento: a release pipeline, 15+ years, languages and frameworks](docs/screenshots/skills.png) | ![The Projects section: each screenshot shown in a browser window](docs/screenshots/projects.png) |
+| ![The Skills bento: a release pipeline, 15+ years, languages and frameworks](docs/screenshots/skills.png) | ![The Projects section: tabs for the four categories, and the open category in its own coloured panel](docs/screenshots/projects.png) |
 
 ![The Experience timeline](docs/screenshots/experience.png)
 
@@ -71,7 +71,7 @@ The site will be at **http://localhost:5173**, and changes reload as you save.
 ```
 src/
 ├── data/        # JSON content: projects, experience, skills, education…
-├── sections/    # Page sections (About, Skills, Projects, Games, Experience, Contact…)
+├── sections/    # Page sections (About, Skills, Projects, Experience, Contact…)
 ├── layout/      # Header, hero and footer
 ├── demos/       # The Stageshow illustrations: hero, release pipeline, project shots
 ├── stageshow/   # The Stageshow React kit, copied from benjitaylor/skills (MIT)
@@ -89,11 +89,12 @@ The animated hero, the release pipeline in Skills and the framed project screens
 
 ## Editing content
 
-All site content lives in **`src/data/*.json`**, so you can update most of it without touching a component. For example, to add a project, add an entry to `src/data/projects.json` (or `src/data/games.json` for a game) and put its screenshot in `public/images/projects/`:
+All site content lives in **`src/data/*.json`**, so you can update most of it without touching a component. For example, to add a project, add an entry to `src/data/projects.json` and put its screenshot in `public/images/projects/`:
 
 ```json
 {
   "title": "My Project",
+  "category": "projects",
   "body": "A short description of what it does.",
   "image": {
     "filename": "/images/projects/my-project.png",
@@ -102,6 +103,8 @@ All site content lives in **`src/data/*.json`**, so you can update most of it wi
   "tags": [{ "label": "TypeScript" }, { "label": "React" }]
 }
 ```
+
+`category` decides which group it appears in: `projects`, `utils` (Utils & Skills), `educational` or `games`. The groups themselves are defined in `src/data/projectCategories.ts`. The first entry in each category is shown large.
 
 A project can also list the status badges from its README under `badges`, each with a `label` (read out in place of the image), a shields.io `image` and a `link`. They show under the project's title, and each one only once shields.io reports it healthy, so a failing build or coverage that hasn't been uploaded yet never shows:
 
