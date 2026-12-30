@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import Hero from './layout/Hero';
 import NavBar from './layout/NavBar';
 import Footer from './layout/Footer';
@@ -15,7 +15,6 @@ import Footer from './layout/Footer';
 const About = lazy(() => import('./sections/About'));
 const Skills = lazy(() => import('./sections/Skills'));
 const Projects = lazy(() => import('./sections/Projects'));
-const Games = lazy(() => import('./sections/Games'));
 const Experience = lazy(() => import('./sections/Experience'));
 const Education = lazy(() => import('./sections/Education'));
 const Voluntary = lazy(() => import('./sections/Voluntary'));
@@ -33,6 +32,22 @@ const PrivacyPolicy = lazy(() => import('./components/PrivacyPolicy'));
 const TermsAndConditions = lazy(() => import('./components/TermsAndConditions'));
 const AccessibilityStatement = lazy(() => import('./components/AccessibilityStatement'));
 const Changelog = lazy(() => import('./components/Changelog'));
+
+/**
+ * Lands on the section named in the address, such as `/#projects`. The browser
+ * looks for it before the lazy sections exist, so this waits for them: it sits
+ * in their Suspense boundary, which reveals them all at once. A page already
+ * scrolled, by the visitor or by a restored visit, is left where it is.
+ */
+const LandOnSection = () => {
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id && window.scrollY === 0) {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    }
+  }, []);
+  return null;
+};
 
 const App = () => (
   <>
@@ -53,13 +68,13 @@ const App = () => (
           <About />
           <Skills />
           <Projects />
-          <Games />
           <Experience />
           <Education />
           <Voluntary />
           <Codewars />
           <Interests />
           <Contact />
+          <LandOnSection />
         </Suspense>
       </main>
     </div>
