@@ -850,6 +850,222 @@
 		]
 	},
 	{
+		"title": "Gazer",
+		"body": "A live 3D map of the sky above you, for the browser: satellites, the Sun, the Moon, planets, stars and constellations, as they are now or at any time from 1900 to 2100. Point a phone at the sky to see what is there, pick anything out to read its story, then fly to a planet or spacecraft to see it close up, or zoom out to the globe and the whole Solar System without a break. It also lists the next 7 days of visible passes, shows live video from the International Space Station, and teaches geography with a card for every country and a quiz. Live planes appear when you run it yourself. Six themes in light and dark, a red night theme, Kid mode and a full list for screen readers, built to WCAG 2.2 AA. No account, adverts or tracking of its own, and your exact position never leaves your device. A static site built with React, React Three Fiber and Vite, with satellite positions calculated in a Web Worker. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/gazer.png",
+			"link": "https://github.com/adrianeyre/gazer"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "React"
+			},
+			{
+				"label": "React Three Fiber"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "Zustand"
+			},
+			{
+				"label": "Tailwind CSS"
+			},
+			{
+				"label": "Web Workers"
+			},
+			{
+				"label": "PWA"
+			},
+			{
+				"label": "Vite"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "WCAG 2.2 AA"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "Release workflow status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/gazer/release.yml?branch=main&label=release",
+				"link": "https://github.com/adrianeyre/gazer/actions/workflows/release.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Latest release",
+				"image": "https://img.shields.io/github/v/release/adrianeyre/gazer?sort=semver&label=version",
+				"link": "https://github.com/adrianeyre/gazer/releases/latest"
+			},
+			{
+				"label": "Website status",
+				"image": "https://img.shields.io/website?url=https%3A%2F%2Fgazer.adrianeyre.co.uk&label=gazer.adrianeyre.co.uk",
+				"link": "https://gazer.adrianeyre.co.uk"
+			},
+			{
+				"label": "MIT licence",
+				"image": "https://img.shields.io/badge/licence-MIT-blue",
+				"link": "https://github.com/adrianeyre/gazer/blob/main/LICENSE"
+			},
+			{
+				"label": "Node.js 26 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D26-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/gazer/blob/main/package.json"
+			},
+			{
+				"label": "pnpm 12",
+				"image": "https://img.shields.io/badge/pnpm-12-F69220?logo=pnpm&logoColor=white",
+				"link": "https://github.com/adrianeyre/gazer/blob/main/package.json"
+			},
+			{
+				"label": "TypeScript 7",
+				"image": "https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white",
+				"link": "https://github.com/adrianeyre/gazer/blob/main/tsconfig.json"
+			},
+			{
+				"label": "WCAG 2.2 AA",
+				"image": "https://img.shields.io/badge/WCAG-2.2%20AA-6f42c1",
+				"link": "https://github.com/adrianeyre/gazer/blob/main/docs/accessibility.md"
+			},
+			{
+				"label": "Conventional Commits 1.0.0",
+				"image": "https://img.shields.io/badge/Conventional%20Commits-1.0.0-FE5196?logo=conventionalcommits&logoColor=white",
+				"link": "https://www.conventionalcommits.org"
+			},
+			{
+				"label": "Released with semantic-release",
+				"image": "https://img.shields.io/badge/semantic--release-conventionalcommits-e10079?logo=semantic-release",
+				"link": "https://github.com/semantic-release/semantic-release"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/gazer"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faGlobe",
+				"link": "https://gazer.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
+		"title": "Dinoverse",
+		"body": "A kid-friendly website for exploring more than a hundred prehistoric Creatures, from the Triassic to the end of the Cretaceous, in realistic 3D and augmented reality. Spin each Creature round, switch between its Life and Fossil views, tap Hotspots for facts and have everything read aloud. Stand it next to a child or a bus, line several up side by side, or place one life-size in your room with AR. Browse with search and filters, explore the world map and the Timeline, take quizzes, play eight games such as Fossil Dig, Memory Match and Dino Top Trumps, design a dinosaur, erupt a volcano in Volcano Maker, and collect Stickers, Badges and your own Dino Park. Easy and Expert Levels, high contrast, less movement, dyslexia-friendly letters and keyboard and screen reader support. No backend, no accounts, no ads and no tracking. Built with React, React Three Fiber, model-viewer and Vite. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
+		"image": {
+			"filename": "/images/projects/dinoverse.png",
+			"link": "https://github.com/adrianeyre/dinoverse"
+		},
+		"tags": [
+			{
+				"label": "TypeScript"
+			},
+			{
+				"label": "React"
+			},
+			{
+				"label": "React Three Fiber"
+			},
+			{
+				"label": "Three.js"
+			},
+			{
+				"label": "model-viewer"
+			},
+			{
+				"label": "AR"
+			},
+			{
+				"label": "Zustand"
+			},
+			{
+				"label": "Vite"
+			},
+			{
+				"label": "Vitest"
+			},
+			{
+				"label": "Playwright"
+			},
+			{
+				"label": "WCAG 2.2 AA"
+			},
+			{
+				"label": "AI Assisted"
+			},
+			{
+				"label": "AI Full Lifecycle"
+			},
+			{
+				"label": "HTML"
+			},
+			{
+				"label": "CSS"
+			}
+		],
+		"badges": [
+			{
+				"label": "CI and deploy status",
+				"image": "https://img.shields.io/github/actions/workflow/status/adrianeyre/dinoverse/ci-deploy.yml?branch=main&label=CI%20and%20deploy",
+				"link": "https://github.com/adrianeyre/dinoverse/actions/workflows/ci-deploy.yml?query=branch%3Amain"
+			},
+			{
+				"label": "Play online",
+				"image": "https://img.shields.io/badge/play-online-1f5c4a",
+				"link": "https://dinoverse.adrianeyre.co.uk"
+			},
+			{
+				"label": "Node.js 22 or later",
+				"image": "https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white",
+				"link": "https://github.com/adrianeyre/dinoverse/blob/main/package.json"
+			},
+			{
+				"label": "TypeScript 6",
+				"image": "https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white",
+				"link": "https://github.com/adrianeyre/dinoverse/blob/main/package.json"
+			},
+			{
+				"label": "WCAG 2.2 AA",
+				"image": "https://img.shields.io/badge/WCAG-2.2%20AA-1f5c4a",
+				"link": "https://github.com/adrianeyre/dinoverse/blob/main/docs/accessibility.md"
+			}
+		],
+		"links": [
+			{
+				"text": "Repo",
+				"font": "brand.faGithub",
+				"link": "https://github.com/adrianeyre/dinoverse"
+			},
+			{
+				"text": "Demo",
+				"font": "free.faGamepad",
+				"link": "https://dinoverse.adrianeyre.co.uk"
+			}
+		]
+	},
+	{
 		"title": "Lookout",
 		"body": "A lightweight, self-hosted dashboard for a Linux server and the Docker containers running on it. Live host metrics — CPU per core, memory and swap, disk space and I/O, network and uptime — with sparklines and amber and red thresholds; every container grouped by Compose project, with health, logs you can follow and search, and secrets masked until revealed; uptime, response time and TLS expiry checks for every website the server hosts; and start, stop and restart with guard-rails but deliberately no shell. Widgets you can drag, resize, pin or hide, six themes in light and dark, all meeting WCAG 2.2 AA. A TypeScript monorepo with a React front end and a Fastify server streaming live data over Server-Sent Events, shipped as one small container with no database. Built end to end with AI assistance across the full software lifecycle — design, implementation, test and documentation.",
 		"image": {
