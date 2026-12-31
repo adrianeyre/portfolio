@@ -94,8 +94,9 @@ const AccessibilityStatement = () => {
           and next buttons at every screen size; swiping is optional.
         </li>
         <li>
-          <strong>Target sizes</strong> — interactive controls give at least a
-          24 by 24 pixel target, and the main actions are 44 pixels or larger.
+          <strong>Target sizes</strong> — on phones, tablets and other touch
+          screens, buttons and menu links are at least 44 pixels tall. Every
+          other control gives at least a 24 by 24 pixel target.
         </li>
         <li>
           <strong>Zoom and reflow</strong> — the page reflows to a single column

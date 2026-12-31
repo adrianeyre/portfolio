@@ -31,12 +31,17 @@ const mockBelowTheFold = () => {
 
 /** Replace IntersectionObserver with one whose callback the test can fire. */
 const captureObserver = () => {
-  const captured: { trigger?: (isIntersecting: boolean) => void; disconnected: boolean } = {
+  const captured: {
+    trigger?: (isIntersecting: boolean) => void;
+    options?: IntersectionObserverInit;
+    disconnected: boolean;
+  } = {
     disconnected: false,
   };
 
   class CapturingObserver {
-    constructor(callback: IntersectionObserverCallback) {
+    constructor(callback: IntersectionObserverCallback, options?: IntersectionObserverInit) {
+      captured.options = options;
       captured.trigger = (isIntersecting: boolean) =>
         callback(
           [{ isIntersecting } as IntersectionObserverEntry],
@@ -132,5 +137,17 @@ describe('Reveal', () => {
     const wrapper = screen.getByText('hello').parentElement as HTMLElement;
 
     expect(wrapper).toHaveAttribute('data-reveal', 'immediate');
+  });
+
+  // A share of the element (it was 20%) is out of reach for one more than five
+  // screens tall, which left long copy invisible on a phone.
+  it('asks for any part of the element, not a share of it', () => {
+    mockReducedMotion(false);
+    mockBelowTheFold();
+    const captured = captureObserver();
+
+    render(<Reveal>Very long copy</Reveal>);
+
+    expect(captured.options?.threshold).toBe(0);
   });
 });

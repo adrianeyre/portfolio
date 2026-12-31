@@ -57,7 +57,10 @@
   --ease: cubic-bezier(0.25, 0.8, 0.25, 1);
 
   font-family: var(--font-sans);
-  font-size: 16px;
+  /* Not a pixel size, so the text size set in the browser is respected. */
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background: var(--bg);
@@ -76,7 +79,8 @@
   --bg: #0a0a0c;
   --text: #ededef; /* 16.9:1 on --bg */
   --text-muted: #a1a1aa; /* 7.6:1 on --bg, 6.9:1 on --surface */
-  --text-faint: #71717a;
+  --text-faint: #8f8f99; /* 6.2:1 on --bg, 5.7:1 on --surface */
+  --danger: #ff8a8f; /* 8.1:1 on --surface */
 
   --surface: #141417;
   --surface-2: #1b1b1f;
@@ -121,7 +125,8 @@
   --bg: #f7f7f5;
   --text: #18181b; /* 16.6:1 on --bg */
   --text-muted: #52525b; /* 7.1:1 on --bg, 7.7:1 on white */
-  --text-faint: #8a8a93;
+  --text-faint: #6b6b74; /* 4.9:1 on --bg, 5.2:1 on white */
+  --danger: #b42318; /* 6.6:1 on white */
 
   --surface: #ffffff;
   --surface-2: #f2f2ef;
@@ -176,9 +181,10 @@ html {
 }
 
 @media (max-width: 1120px) {
-  html {
+  /* `:root`, not `html`: the token is set on :root above, which outranks it. */
+  :root {
     /* The section links drop to a second row in the header at this width (see .site-header-inner). */
-    --header-height: 104px;
+    --header-height: 107px;
   }
 }
 
@@ -409,6 +415,10 @@ ol {
   color: var(--text);
 }
 
+.menu-button {
+  display: none;
+}
+
 .theme-toggle {
   display: inline-flex;
   flex: none;
@@ -435,6 +445,7 @@ ol {
 @media (max-width: 1120px) {
   .site-header-inner {
     flex-wrap: wrap;
+    min-height: 0;
     gap: 0 12px;
     padding-top: 8px;
   }
@@ -1139,6 +1150,8 @@ ol {
 
 .badge-list a {
   display: block;
+  /* 20px of image and 4px of link: the 24px minimum target (WCAG 2.5.8). */
+  padding: 2px 0;
   border-radius: 3px;
   line-height: 0;
   transition: opacity 0.15s ease;
@@ -2114,7 +2127,7 @@ ol {
   border-radius: 999px;
   background: var(--accent-soft);
   border: 1px solid var(--border-subtle);
-  color: var(--accent-text);
+  color: var(--accent-strong);
   font-weight: 500;
 }
 
@@ -2176,11 +2189,11 @@ ol {
 }
 
 .form-field input[aria-invalid='true'] {
-  border-color: #e5484d;
+  border-color: var(--danger);
 }
 
 .form-error {
-  color: #ff6369;
+  color: var(--danger);
   font-size: 0.85rem;
   font-weight: 500;
 }
@@ -2262,9 +2275,12 @@ ol {
 /* ===== Cookie consent banner + policy modal (ported from belvoircare) ===== */
 .cookie-banner {
   position: fixed;
-  left: 50%;
+  /* Centred by its margins: Framer Motion owns `transform` here, and replaces
+     a translateX(-50%), which left the banner hanging off the right edge. */
+  right: 0;
+  left: 0;
+  margin-inline: auto;
   bottom: calc(var(--footer-height) + clamp(0.8rem, 3vw, 1.4rem));
-  transform: translateX(-50%);
   width: min(100% - 1.6rem, 720px);
   z-index: 300;
   display: flex;
@@ -2705,4 +2721,506 @@ ol {
 .footer-repo-link svg {
   font-size: 1.05em;
   flex-shrink: 0;
+}
+
+/* ============================= Small screens ============================= */
+
+/*
+ * Everything a phone or tablet needs on top of the layouts above, kept in one
+ * place and last so it wins without extra specificity.
+ *
+ *   touch       44px targets, wherever the pointer is a finger
+ *   <= 1120px   tablets: one offset under the header, not two
+ *   <= 820px    phones, and phones on their side: menu button, plain footer
+ *   <= 760px    one column for the two-column sections
+ *   <= 640px    phone type and spacing
+ *   <= 360px    the narrowest phones, and a desktop at 400% zoom
+ */
+
+@media (max-width: 1120px), (pointer: coarse) {
+  .nav-links a,
+  .replay,
+  .button-small,
+  .text-button,
+  .cred-link,
+  .kata-toggle,
+  .kata-card .project-actions a {
+    min-height: 44px;
+  }
+
+  .theme-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .replay {
+    padding: 0 16px;
+  }
+
+  .kata-toggle {
+    display: flex;
+    align-items: center;
+  }
+
+  /* The images stay 20px tall; the link around each is what grows. */
+  .badge-list {
+    gap: 4px 8px;
+  }
+
+  .badge-list a {
+    padding: 6px 0;
+  }
+
+  .footer-inner {
+    padding-block: 0;
+  }
+
+  .footer-legal-link,
+  .footer-repo-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-align: left;
+  }
+
+  .tag-list li,
+  .kata-tags span,
+  .photo-label,
+  .music-count {
+    font-size: 0.875rem;
+  }
+
+  /* No double-tap-to-zoom wait on controls; pinch zoom is untouched. */
+  a,
+  button {
+    touch-action: manipulation;
+  }
+}
+
+@media (max-width: 1120px) {
+  :root {
+    --footer-height: 45px;
+  }
+
+  /* The page's scroll-padding already clears the header. */
+  .section {
+    scroll-margin-top: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-aside {
+    position: static;
+  }
+}
+
+/* The second query is a phone on its side, where height is what is scarce. */
+@media (max-width: 820px), (max-width: 1120px) and (max-height: 500px) {
+  :root {
+    --header-height: 60px;
+    --footer-height: 0px;
+  }
+
+  .site-header-inner {
+    flex-wrap: nowrap;
+    gap: 8px;
+    min-height: var(--header-height);
+    padding-top: 0;
+  }
+
+  /* Over the cookie banner while open, so neither hides the other's controls. */
+  .site-header.menu-open {
+    z-index: 310;
+    border-bottom-color: var(--border);
+    background: var(--bg);
+  }
+
+  .brand {
+    min-width: 0;
+    gap: 8px;
+    line-height: 1.15;
+  }
+
+  .nav {
+    order: 0;
+    flex: none;
+    margin: 0;
+    overflow: visible;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .menu-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+
+  .menu-button svg {
+    font-size: 1.15em;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+    gap: 8px;
+    width: auto;
+    max-height: calc(100vh - var(--header-height));
+    max-height: calc(100dvh - var(--header-height));
+    padding: 12px var(--gutter) 20px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg);
+    box-shadow: var(--shadow-raised);
+  }
+
+  .menu-open .nav-links {
+    display: grid;
+  }
+
+  .nav-links a {
+    width: 100%;
+    min-height: 48px;
+    padding: 0 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 1rem;
+  }
+
+  .nav-links a.active {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-text);
+    font-weight: 600;
+  }
+
+  /*
+   * The end of the page rather than a bar over it: every link is on screen,
+   * and the height goes back to the content.
+   */
+  .footer-panel {
+    position: static;
+    background: var(--surface);
+    font-size: 0.9rem;
+  }
+
+  .footer-inner {
+    flex-wrap: wrap;
+    gap: 0 24px;
+    padding: 16px var(--gutter) calc(16px + env(safe-area-inset-bottom, 0px));
+    overflow: visible;
+    white-space: normal;
+  }
+
+  .footer-credit {
+    flex-basis: 100%;
+    padding: 8px 0;
+  }
+
+  .footer-sep {
+    display: none;
+  }
+
+  /*
+   * While the cookie notice is up, focused controls scroll clear of it, and
+   * the footer's links can be scrolled out from under it (WCAG 2.4.11).
+   */
+  html:has(.cookie-banner) {
+    scroll-padding-bottom: 330px;
+  }
+
+  body:has(.cookie-banner) {
+    padding-bottom: 330px;
+  }
+}
+
+@media (max-width: 760px) {
+  .contact-grid,
+  .playlist-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-form {
+    padding: 20px;
+  }
+
+  .contact-intro .section-header {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 28px 0 48px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 13vw, 3.5rem);
+  }
+
+  .hero-actions .button {
+    flex: 1 1 auto;
+    min-height: 48px;
+  }
+
+  .hero-facts {
+    margin-top: 32px;
+  }
+
+  /*
+   * With the browser's text size turned up, one long word can be wider than
+   * the screen. Columns may shrink below it, and it breaks rather than pushing
+   * the page sideways (WCAG 1.4.4, 1.4.10).
+   */
+  .bento,
+  .strengths,
+  .project-grid,
+  .cred-grid,
+  .cred-grid-two,
+  .cred-meta,
+  .cred-points,
+  .kata-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page-shell {
+    overflow-wrap: anywhere;
+  }
+
+  .button {
+    max-width: 100%;
+    padding-block: 8px;
+    line-height: 1.2;
+    white-space: normal;
+  }
+
+  .section {
+    padding: 48px 0;
+  }
+
+  .section-header {
+    margin-bottom: 28px;
+  }
+
+  /* Reading text at the full 16px, and nothing under 14px. */
+  .project-text,
+  .role-points,
+  .role-company,
+  .cred-body,
+  .cred-meta,
+  .cred-points,
+  .check-list li,
+  .kata-content p,
+  .playlist-description,
+  .modal-body p,
+  .modal-body li,
+  .cookie-text {
+    font-size: 1rem;
+  }
+
+  .about-copy > div:first-child p:first-child {
+    font-size: 1.15rem;
+  }
+
+  .eyebrow,
+  .section-tag,
+  .hero-facts dt,
+  .replay,
+  .project-kicker,
+  .playlist-handle,
+  .form-error,
+  .policy-updated,
+  .cookie-table,
+  .cookie-table caption,
+  .cookie-table th {
+    font-size: 0.875rem;
+  }
+
+  .text-button,
+  .cred-link,
+  .music-title,
+  .music-now-title,
+  .form-alert-body,
+  .contact-status {
+    font-size: 0.95rem;
+  }
+
+  .card,
+  .strength,
+  .tile-stat,
+  .project-body,
+  .project-card.featured .project-body {
+    padding: 20px;
+  }
+
+  .tile-copy {
+    padding: 20px 20px 0;
+  }
+
+  .mark-list {
+    gap: 8px;
+    padding: 20px;
+  }
+
+  /* Text beside a logo wraps on a phone, so both start on the first line. */
+  .role-head,
+  .cred-head {
+    align-items: flex-start;
+  }
+
+  .cred-head h3 {
+    align-self: center;
+  }
+
+  /* The value wraps in its own column rather than back under its label. */
+  .cred-meta li:has(> .meta-label) {
+    display: flex;
+    gap: 12px;
+  }
+
+  .meta-label {
+    flex: none;
+    min-width: 6em;
+  }
+
+  /*
+   * One column, with the player first. It stays under the header on a phone
+   * held upright, so choosing a track from a long list never plays it off
+   * screen; on its side there is no height to spare for that.
+   */
+  .music-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .music-player {
+    position: static;
+    order: -1;
+  }
+
+  .contact-submit {
+    align-self: stretch;
+  }
+
+  /* A sheet along the bottom, close to the thumb and as tall as it can be. */
+  .modal-overlay {
+    place-items: end center;
+    padding: 8px;
+  }
+
+  .modal {
+    max-height: calc(100vh - 16px);
+    max-height: calc(100dvh - 16px);
+    border-radius: 20px;
+  }
+
+  .modal-head {
+    padding-block: 12px;
+  }
+
+  .modal-head h2 {
+    font-size: 1.25rem;
+  }
+
+  .cookie-banner {
+    max-height: calc(100vh - var(--header-height) - 24px);
+    max-height: calc(100dvh - var(--header-height) - 24px);
+    padding: 16px;
+    overflow-y: auto;
+  }
+
+  .cookie-ic {
+    display: none;
+  }
+
+  .cookie-btn {
+    padding-inline: 1rem;
+    white-space: nowrap;
+  }
+
+  .cookie-text {
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 640px) and (min-height: 600px) {
+  .music-player {
+    position: sticky;
+    top: var(--header-height);
+    z-index: 1;
+    padding: 12px 0;
+    background: var(--bg);
+  }
+
+  /* Keyboard focus in the list stops below the pinned player, not under it. */
+  .music-accordion-trigger,
+  .music-track {
+    scroll-margin-top: calc(56.25vw + 80px);
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-facts div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .category-picker {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .category-tile {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0 14px;
+    align-items: center;
+  }
+
+  .category-tile .category-icon {
+    grid-row: span 2;
+    margin-bottom: 0;
+  }
+
+  .category-header {
+    gap: 12px;
+  }
+
+  .role-inner {
+    gap: 8px;
+  }
+
+  .role-card {
+    padding: 16px;
+  }
+}
+
+/* Hover effects stick after a tap on a touch screen, so they are kept off it. */
+@media (hover: none) {
+  .photo:hover img,
+  .playlist-card:hover,
+  .playlist-card:hover .playlist-go,
+  .contact-submit:hover,
+  .cookie-btn-accent:hover,
+  .modal-close:hover {
+    transform: none;
+  }
 }

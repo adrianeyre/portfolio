@@ -57,19 +57,21 @@ describe('Playlists', () => {
     },
   ];
 
+  // Browsers put a space between the flex children that make up the name;
+  // jsdom has no layout and runs them together, hence the `\s*`.
   it('names the destination for each kind of source', () => {
     render(<Playlists playlists={playlists} />);
 
     expect(
-      screen.getByRole('link', { name: /Chase AI on YouTube, @Chase-H-AI \(opens in a new tab\)/ }),
+      screen.getByRole('link', { name: /Chase AI\s*on YouTube,\s*@Chase-H-AI\s*\(opens in a new tab\)/ }),
     ).toHaveAttribute('href', 'https://www.youtube.com/@Chase-H-AI');
     expect(
       screen.getByRole('link', {
-        name: /The Faction Group website, gofactiongroup.com \(opens in a new tab\)/,
+        name: /The Faction Group\s*website,\s*gofactiongroup.com\s*\(opens in a new tab\)/,
       }),
     ).toHaveAttribute('href', 'https://gofactiongroup.com');
     expect(
-      screen.getByRole('link', { name: /TLDR newsletter, tldr.tech \(opens in a new tab\)/ }),
+      screen.getByRole('link', { name: /TLDR\s*newsletter,\s*tldr.tech\s*\(opens in a new tab\)/ }),
     ).toHaveAttribute('href', 'https://tldr.tech');
   });
 
