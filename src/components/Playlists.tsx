@@ -33,8 +33,9 @@ const SOURCES: Record<PlaylistIcon, { Icon: ComponentType; destination: string }
  * Unlike the music list below it, there is no embedded player here: these are
  * whole sources rather than single tracks, so the useful action is to leave for
  * them. Each card is one `<a>` rather than a div wrapping a link, so it is a
- * single tab stop with the whole card as its target, and the accessible name
- * says where it goes and that it opens in a new tab.
+ * single tab stop with the whole card as its target. Its name is its own text,
+ * so voice control can match what is on screen, plus hidden words for where it
+ * goes and that it opens in a new tab (WCAG 2.5.3 Label in Name).
  */
 const Playlists = ({ playlists }: PlaylistsProps) => (
   <ul className="playlist-grid">
@@ -48,14 +49,19 @@ const Playlists = ({ playlists }: PlaylistsProps) => (
             href={playlist.link}
             target="_blank"
             rel="noreferrer"
-            aria-label={`${playlist.name} ${destination}, ${playlist.handle} (opens in a new tab)`}
           >
             <span className="playlist-icon" aria-hidden="true">
               <Icon />
             </span>
             <span className="playlist-copy">
-              <span className="playlist-name">{playlist.name}</span>
-              <span className="playlist-handle">{playlist.handle}</span>
+              <span className="playlist-name">
+                {playlist.name}
+                <span className="visually-hidden">{` ${destination}, `}</span>
+              </span>
+              <span className="playlist-handle">
+                {playlist.handle}
+                <span className="visually-hidden"> (opens in a new tab) </span>
+              </span>
               <span className="playlist-description">{playlist.description}</span>
             </span>
             <span className="playlist-go" aria-hidden="true">

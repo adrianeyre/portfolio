@@ -62,7 +62,12 @@ const Reveal = ({ children, delay = 0, offset = 24, duration = 0.5, className }:
           observer.disconnect();
         }
       },
-      { threshold: 0.2 }
+      /*
+       * A strip at the bottom of the screen rather than a share of the element.
+       * With a share, an element more than a few screens tall (long copy on a
+       * phone, or at high zoom) can never reach it and stays invisible.
+       */
+      { threshold: 0, rootMargin: '0px 0px -10% 0px' }
     );
 
     observer.observe(element);
